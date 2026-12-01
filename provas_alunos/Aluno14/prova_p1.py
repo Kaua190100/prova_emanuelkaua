@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Emanuel Kaua Oliveira Santos"       # preencha com seu nome completo
+MATRICULA = "2026211510465"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,27 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+Uma lista é uma estrutura que permite armazenar vários elementos em uma sequência ordenada. Cada elemento é acessado por meio de sua posição (índice), começando pelo número 0. </br>
+# Criando uma lista
+alunos = ["Ana", "João", "Maria"]
+
+# Acessando um elemento
+print(alunos[0])
+
+# Resultado: Ana
+
+Um dicionário é uma estrutura que armazena dados em pares de chave e valor. Cada informação possui uma chave que permite localizar e acessar seu respectivo valor.
+# Criando um dicionário
+aluno = {
+    "nome": "Ana",
+    "idade": 18,
+    "nota": 9.5
+}
+
+# Acessando um elemento
+print(aluno["nome"])
+
+# Resultado: Ana
 """
 
 
@@ -73,6 +93,7 @@ def _testes():
     assert alunos_aprovados(alunos, media_minima=8.0) == ["Carla"], "Falhou: média mínima 8.0"
     assert alunos_aprovados(alunos, media_minima=9.5) == [], "Falhou: ninguém aprovado"
     assert alunos_aprovados([]) == [], "Falhou: lista de alunos vazia"
+
     print("Todos os testes passaram!")
 
 
